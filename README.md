@@ -1,30 +1,30 @@
-# Sistema Escolar - MVC
+# Sistema de Gestão Escolar
 
-Este projeto é um sistema backend desenvolvido com Node.js utilizando o padrão MVC (Model-View-Controller) e integração com banco de dados.
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
+Projeto acadêmico de gestão escolar com arquitetura MVC e integração com banco de dados relacional.
 
 ## Funcionalidades
 
 - Cadastro de alunos
 - Listagem de dados
-- Estrutura organizada em MVC
-- Integração com banco de dados
+- Organização em Model, View e Controller
 
-## Tecnologias
+## Stack
 
-- Node.js
-- JavaScript
-- Banco de Dados (ex: MySQL ou SQLite)
+Node.js · Express · EJS · MySQL (mysql2) · Nodemon
 
-## Estrutura
+## Execução local
 
-- `models` → regras de negócio e banco
-- `controllers` → lógica da aplicação
-- `views` → interface (se tiver)
-
-## Como executar
-
-1. Clone o repositório
-2. Instale as dependências:
-
-``bash
+```bash
+git clone https://github.com/Biel2205/escola-mvc-database.git
+cd escola-mvc-database
 npm install
+npm start
+```
+
+Configure previamente o banco MySQL conforme as configurações do projeto.
+
+## Autor
+
+[Gabriel Antonio](https://github.com/Biel2205)
